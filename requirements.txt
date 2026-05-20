@@ -1,0 +1,14 @@
+# MEV Arbitrage Engine v3.0 — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# Core: AsyncWeb3 with WebSocket support (MUST be >=6.15.0 for WebSocketProvider)
+web3[async]>=6.15.0
+
+# Secret management
+python-dotenv>=1.0.0
+
+# Async HTTP (used by web3.py internally)
+aiohttp>=3.9.0
+
+# WebSocket transport (required by web3.py WebSocketProvider)
+websockets>=12.0
